@@ -14,7 +14,7 @@ E2=Employe('padma', 400000, 102)
 E1.display()
 E2.display()
 
-'''
+
 Write  a  program  to  determine  total , average  and  grade  of  a  student
 Inputs  are  Roll Number , Stud  Name , Marks  of  3  subjects  and  Gender
 
@@ -60,7 +60,7 @@ S1.get()
 S1.compute()
 S1.disp()
 print(S1)
-'''
+
 class  date:
 	def   disp(self):
 		print('dd : ' , self . dd)
